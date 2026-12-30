@@ -1,0 +1,7 @@
+.git/
+*.zip
+*.docx
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
